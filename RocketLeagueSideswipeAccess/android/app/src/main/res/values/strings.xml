@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">RocketLeagueSideswipeAccess</string>
+    <string name="accessibility_service_description">Rocket League Sideswipe Access provides assistive technology for players with disabilities. This service enables automated input simulation based on AI-powered game analysis to help blind, visually impaired, and physically disabled players enjoy Rocket League Sideswipe independently.</string>
+    <string name="screen_capture_notification_title">Screen Capture Active</string>
+    <string name="screen_capture_notification_text">Capturing screen for accessibility assistance</string>
+    <string name="ai_processing_notification_title">AI Processing Active</string>
+    <string name="ai_processing_notification_text">Analyzing game state for accessibility assistance</string>
+</resources>
